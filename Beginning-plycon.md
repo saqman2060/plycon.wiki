@@ -26,4 +26,5 @@ The list below are all convenience scripts plycon runs
  
 **create a rsa ssh key** - sshkey  
 
+**Test the speed of your Internet connection bidirectional from server to computer** - speedtest-cli
  
